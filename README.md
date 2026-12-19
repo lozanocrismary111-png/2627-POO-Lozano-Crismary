@@ -34,3 +34,34 @@ En la programación orientada a objetos los datos (atributos) y las acciones
 varios objetos sin repetir código, y el programa queda más organizado y
 fácil de mantener. Además, la clase aplica abstracción, porque representa
 una mascota real con sus características y comportamientos.
+-------------------------------------------------------------------------
+
+# 🍽️ Semana 4: Restaurante App (POO modular en Python)
+
+**Estudiante:** Crismary Lozano
+
+## Descripción
+
+Sistema básico de gestión de un restaurante hecho con Programación Orientada a Objetos. Permite registrar productos (platos y bebidas) y clientes, y mostrar la información almacenada.
+
+## Estructura
+
+```
+restaurante_app/
+├── modelos/
+│   ├── producto.py    # Clase Producto
+│   └── cliente.py     # Clase Cliente
+├── servicios/
+│   └── restaurante.py # Clase Restaurante (gestiona productos y clientes)
+└── main.py            # Punto de arranque
+```
+
+## Ejecución
+
+Desde la carpeta `restaurante_app`:
+
+    python main.py
+
+## Reflexión
+
+Modularizar el software permite dividir el programa en partes con una responsabilidad específica: los modelos representan los datos, el servicio gestiona las operaciones y `main.py` coordina todo. Así el código es más claro, fácil de mantener y reutilizable, y se pueden agregar nuevas funciones sin afectar lo que ya funciona.
